@@ -1,29 +1,17 @@
+# Android client
 
-# Techonlogies used
+Open the **repository root** in Android Studio. Run the `app` module on Android 7.0 or later. The phone needs an accelerometer, a light sensor, or both. Only the internet permission is requested for streaming.
 
-| Kotlin Socket server PC  | Android Jetpack Compose Application |
-| ------------- | ------------- |
-| <img src= "https://user-images.githubusercontent.com/20628286/171086480-38a3a7f5-67bc-417d-853e-cf5e0e13cea4.gif" width ="700">|   <img src= "https://user-images.githubusercontent.com/20628286/171086474-05156e46-28e3-485e-b819-c2f33ac6db6f.gif" width ="200">
-#### Recordings happened at diffrenet times 
+<p>
+  <img src="../docs/android-dark.png" width="32%" alt="Dark mode with connection fields and live preview" />
+  <img src="../docs/android.png" width="32%" alt="Connected in light mode" />
+</p>
 
-## Server Code : Kotlin
-Server socket <br>
-Swing GUI to show sesnor Data
+See [setup and pairing](../README.md#run-it-locally) and the [protocol](../docs/protocol.md).
 
+- `data/SensorReadings.kt` registers listeners for a foreground collection.
+- `data/SensorClient.kt` sends the latest snapshot over a persistent socket.
+- `ui/AppViewModel.kt` owns the connection, validates user input and restores the last successful endpoint.
+- `ui/MainActivity.kt` manages the activity lifecycle and responsive Compose screen.
 
-## Client : Android App
-Jetpack compose <br>
-Sensors <br>
-View model
-
-
-### Note the server code isn't perfect it's just for testing
-
-The app code could use some refactor in the models.
-feel free to do it yourself because i'm probably not coming back to this weekend project ;)
-
-<br>
-This is the Android app Branch. 
-The server has its own Branch.
-
-This is to make cloning the project easier 
+Run `./gradlew :app:testDebugUnitTest :app:lintDebug` from the repository root. The Android JVM tests use the actual desktop server for the loopback test. Desktop dependencies are scoped to tests and stay out of the Android app.

@@ -1,13 +1,9 @@
+# Desktop receiver
 
+Run `./gradlew -PdesktopOnly :server:run` from the **repository root** with JDK 17 in a graphical session. Use the address and pairing code displayed in the window to connect the [Android client](../Android%20Client/).
 
- <img src= "https://user-images.githubusercontent.com/20628286/171086480-38a3a7f5-67bc-417d-853e-cf5e0e13cea4.gif" width ="600">
+The receiver supports one active phone. `ServerIdentity` creates a temporary certificate and code. `SocketServerRepository` bounds handshake work and frame deadlines. `Main` hands the latest snapshot to Swing at most ten times per second, keeping network I/O off the UI thread.
 
-## Server Code : Kotlin
-Server socket <br>
-Swing GUI to show sesnor Data
+Run `./gradlew -PdesktopOnly :server:test :server:distZip` to run the tests and create a ZIP with both launch scripts and all dependencies. The standalone server JAR needs its companion libraries.
 
-
-### Note the server code isn't perfect it's just for testing
-
-<br>
-This is the Kotlin source. 
+See [setup and troubleshooting](../README.md) and the [wire protocol](../docs/protocol.md).
