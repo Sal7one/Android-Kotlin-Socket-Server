@@ -1,9 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">ServerSocket</string>
-    <string name="connected">Connected</string>
+    <string name="app_name">Sensor Socket</string>
+    <string name="local_only">Local only</string>
     <string name="connecting">Connecting</string>
+    <string name="streaming">Streaming</string>
+    <string name="ambient_light">Ambient light</string>
+    <string name="lux">lux</string>
+    <string name="acceleration">Acceleration</string>
+    <string name="acceleration_unit">m/s²</string>
+    <string name="waiting">Waiting for data…</string>
+    <string name="unavailable">Unavailable</string>
+    <string name="connect_to_desktop">Connect to desktop</string>
+    <string name="endpoint">%1$s:%2$s</string>
+    <string name="connection_hint">Use the address and pairing code shown in Sensor Socket on your computer.</string>
+    <string name="connecting_hint">Checking the server and pairing code…</string>
+    <string name="streaming_hint">Sending readings over an encrypted connection. Leaving the app stops the stream.</string>
+    <string name="ip_address">IP address</string>
+    <string name="example_address">192.168.1.10</string>
+    <string name="port">Port</string>
+    <string name="pairing_code">Pairing code</string>
+    <string name="show_code">Show pairing code</string>
+    <string name="hide_code">Hide pairing code</string>
     <string name="connect">Connect</string>
-    <string name="no_host">No host found with this IP and Port</string>
-    <string name="something_wrong">Something wrong happened</string>
-    <string name="check_the_connection">Check your WIFI</string>
+    <string name="cancel">Cancel</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="invalid_host">Enter the desktop IPv4 address, such as 192.168.1.10.</string>
+    <string name="invalid_port">Enter a port from 1 to 65535.</string>
+    <string name="invalid_code">Enter all 24 characters of the code using 0–9 and A–F. Spaces and hyphens are optional.</string>
+    <string name="no_sensors">Streaming requires a light sensor or accelerometer. Neither is available on this device.</string>
+    <string name="unreachable">Cannot reach the desktop. Check the address, port and local network connection.</string>
+    <string name="timeout">The desktop took too long to respond. Check that the server is running and try again.</string>
+    <string name="pairing_failed">Check the desktop address and current code. After repeated failures, wait 30 seconds and try again.</string>
+    <string name="busy">The desktop is busy. Disconnect the other device and try again.</string>
+    <string name="disconnected">Connection lost. Check the desktop and reconnect.</string>
 </resources>
